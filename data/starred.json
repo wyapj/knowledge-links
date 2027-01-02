@@ -1,6 +1,6 @@
 {
   "username": "wyapj",
-  "generatedAt": "2027-01-01T09:56:22.511Z",
+  "generatedAt": "2027-01-02T09:21:45.841Z",
   "source": "github-actions",
   "count": 85,
   "repos": [
@@ -10,7 +10,7 @@
       "html_url": "https://github.com/datawhalechina/every-embodied",
       "description": "仅需Python基础，从0构建自己的具身智能机器人；从0逐步构建VLA/OpenVLA/SmolVLA/Pi0， 深入理解具身智能",
       "language": "Jupyter Notebook",
-      "stargazers_count": 4883,
+      "stargazers_count": 4887,
       "forks_count": 462,
       "topics": [
         "embodied-agent",
@@ -20,7 +20,7 @@
         "smolvla",
         "vision-language-action-model"
       ],
-      "pushed_at": "2026-12-30T13:52:06Z",
+      "pushed_at": "2027-01-01T12:03:28Z",
       "created_at": "2024-12-08T13:33:40Z",
       "archived": false,
       "starred_at": "2026-12-30T00:44:01Z"
@@ -31,10 +31,10 @@
       "html_url": "https://github.com/Seeed-Projects/reBot-DevArm",
       "description": "Open Source Robotic Arm for All Developers",
       "language": "Python",
-      "stargazers_count": 4988,
-      "forks_count": 532,
+      "stargazers_count": 4991,
+      "forks_count": 533,
       "topics": [],
-      "pushed_at": "2027-01-01T07:05:21Z",
+      "pushed_at": "2027-01-02T06:36:21Z",
       "created_at": "2025-11-25T06:01:17Z",
       "archived": false,
       "starred_at": "2026-12-10T09:23:21Z"
@@ -73,7 +73,7 @@
       "html_url": "https://github.com/openvla/openvla",
       "description": "OpenVLA: An open-source vision-language-action model for robotic manipulation.",
       "language": "Python",
-      "stargazers_count": 7459,
+      "stargazers_count": 7460,
       "forks_count": 898,
       "topics": [],
       "pushed_at": "2025-03-23T23:41:01Z",
@@ -87,7 +87,7 @@
       "html_url": "https://github.com/helloHub1212/dsh-windows-mcp",
       "description": "Windows desktop automation for DeepSeek Harness: the in-box MCP client bridge mounted against CursorTouch/Windows-MCP, with an off-by-default Computer Use switch and an in-app dependency installer.",
       "language": "JavaScript",
-      "stargazers_count": 4532,
+      "stargazers_count": 4562,
       "forks_count": 27,
       "topics": [
         "computer-use",
@@ -138,8 +138,8 @@
       "html_url": "https://github.com/facebookresearch/habitat-lab",
       "description": "A modular high-level library to train embodied AI agents across a variety of tasks and environments.",
       "language": "Python",
-      "stargazers_count": 3219,
-      "forks_count": 693,
+      "stargazers_count": 3220,
+      "forks_count": 694,
       "topics": [
         "ai",
         "computer-vision",
@@ -163,7 +163,7 @@
       "html_url": "https://github.com/openai/CLIP",
       "description": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",
       "language": "Jupyter Notebook",
-      "stargazers_count": 34760,
+      "stargazers_count": 34761,
       "forks_count": 4068,
       "topics": [
         "deep-learning",
@@ -229,8 +229,8 @@
       "html_url": "https://github.com/youngyangyang04/llm-master",
       "description": "大模型（LLM）全栈学习路线与中文教程🔥：覆盖 Prompt Engineering、RAG、AI Agent、MCP、微调、模型部署、Transformer、AI 编程与大厂面试，从入门到生产实践。",
       "language": null,
-      "stargazers_count": 1998,
-      "forks_count": 210,
+      "stargazers_count": 1999,
+      "forks_count": 211,
       "topics": [
         "agent",
         "large-language-models",
@@ -269,14 +269,14 @@
       "html_url": "https://github.com/ros-navigation/navigation2",
       "description": "ROS 2 Navigation Framework and System",
       "language": "C++",
-      "stargazers_count": 5281,
-      "forks_count": 2121,
+      "stargazers_count": 5282,
+      "forks_count": 2120,
       "topics": [
         "navigation",
         "robotics",
         "ros2"
       ],
-      "pushed_at": "2026-12-31T09:18:42Z",
+      "pushed_at": "2027-01-02T00:04:25Z",
       "created_at": "2018-05-29T23:35:08Z",
       "archived": false,
       "starred_at": "2026-08-31T09:49:05Z"
@@ -287,7 +287,7 @@
       "html_url": "https://github.com/Mikoto10032/DeepLearning",
       "description": "深度学习入门教程, 优秀文章, Deep Learning Tutorial",
       "language": "Jupyter Notebook",
-      "stargazers_count": 17955,
+      "stargazers_count": 17956,
       "forks_count": 3867,
       "topics": [
         "cnn",
@@ -314,8 +314,8 @@
       "html_url": "https://github.com/sindresorhus/awesome",
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "language": null,
-      "stargazers_count": 562199,
-      "forks_count": 39470,
+      "stargazers_count": 562846,
+      "forks_count": 39501,
       "topics": [
         "awesome",
         "awesome-list",
@@ -334,7 +334,7 @@
       "html_url": "https://github.com/xiaomi-research/recogdrive",
       "description": "[ICLR 2026] ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving",
       "language": "Python",
-      "stargazers_count": 648,
+      "stargazers_count": 649,
       "forks_count": 77,
       "topics": [
         "autonomous-driving",
@@ -356,7 +356,7 @@
       "html_url": "https://github.com/OpenDriveLab/End-to-end-Autonomous-Driving",
       "description": "[IEEE T-PAMI 2024] All you need for End-to-end Autonomous Driving",
       "language": null,
-      "stargazers_count": 3744,
+      "stargazers_count": 3745,
       "forks_count": 339,
       "topics": [
         "autonomous-driving",
@@ -375,8 +375,8 @@
       "html_url": "https://github.com/AtsushiSakai/PythonRobotics",
       "description": "Python sample codes and textbook for robotics algorithms.",
       "language": "Python",
-      "stargazers_count": 31289,
-      "forks_count": 7501,
+      "stargazers_count": 31302,
+      "forks_count": 7502,
       "topics": [
         "algorithm",
         "animation",
@@ -395,7 +395,7 @@
         "robotics",
         "slam"
       ],
-      "pushed_at": "2027-01-01T04:15:05Z",
+      "pushed_at": "2027-01-02T06:02:59Z",
       "created_at": "2016-03-21T09:34:43Z",
       "archived": false,
       "starred_at": "2026-05-20T06:54:43Z"
@@ -426,7 +426,7 @@
       "html_url": "https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers",
       "description": "A curated list of papers and resources based on the survey \"Code as Agent Harness\"",
       "language": null,
-      "stargazers_count": 789,
+      "stargazers_count": 790,
       "forks_count": 75,
       "topics": [],
       "pushed_at": "2026-05-20T05:27:50Z",
@@ -488,8 +488,8 @@
       "html_url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stargazers_count": 278648,
-      "forks_count": 64074,
+      "stargazers_count": 278901,
+      "forks_count": 64198,
       "topics": [
         "ai",
         "ai-agent",
@@ -505,7 +505,7 @@
         "nous-research",
         "openai"
       ],
-      "pushed_at": "2027-01-01T09:53:43Z",
+      "pushed_at": "2027-01-02T09:14:34Z",
       "created_at": "2025-07-22T22:22:28Z",
       "archived": false,
       "starred_at": "2026-04-14T01:10:24Z"
@@ -516,7 +516,7 @@
       "html_url": "https://github.com/Lordog/dive-into-llms",
       "description": "《动手学大模型Dive into LLMs》系列编程实践教程",
       "language": "Jupyter Notebook",
-      "stargazers_count": 62823,
+      "stargazers_count": 62834,
       "forks_count": 7563,
       "topics": [],
       "pushed_at": "2025-10-10T06:25:48Z",
@@ -530,10 +530,10 @@
       "html_url": "https://github.com/anthropics/claude-code",
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "language": "TypeScript",
-      "stargazers_count": 161160,
-      "forks_count": 24945,
+      "stargazers_count": 161236,
+      "forks_count": 24958,
       "topics": [],
-      "pushed_at": "2026-12-31T21:25:19Z",
+      "pushed_at": "2027-01-02T07:25:26Z",
       "created_at": "2025-02-22T17:41:21Z",
       "archived": false,
       "starred_at": "2026-04-07T01:58:53Z"
@@ -544,8 +544,8 @@
       "html_url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stargazers_count": 332850,
-      "forks_count": 48417,
+      "stargazers_count": 333325,
+      "forks_count": 48498,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -556,7 +556,7 @@
         "mcp",
         "productivity"
       ],
-      "pushed_at": "2027-01-01T09:46:20Z",
+      "pushed_at": "2027-01-02T08:59:51Z",
       "created_at": "2026-01-18T00:51:51Z",
       "archived": false,
       "starred_at": "2026-04-07T01:58:02Z"
@@ -567,7 +567,7 @@
       "html_url": "https://github.com/MoonshotAI/Attention-Residuals",
       "description": null,
       "language": null,
-      "stargazers_count": 3600,
+      "stargazers_count": 3599,
       "forks_count": 217,
       "topics": [],
       "pushed_at": "2026-03-17T06:23:11Z",
@@ -581,7 +581,7 @@
       "html_url": "https://github.com/Farama-Foundation/HighwayEnv",
       "description": "A collection of environments for autonomous driving and tactical decision-making tasks",
       "language": "Python",
-      "stargazers_count": 3362,
+      "stargazers_count": 3363,
       "forks_count": 921,
       "topics": [
         "autonomous-driving",
@@ -670,14 +670,14 @@
       "html_url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stargazers_count": 67004,
-      "forks_count": 11765,
+      "stargazers_count": 67025,
+      "forks_count": 11768,
       "topics": [
         "advanced-driver-assistance-systems",
         "driver-assistance-systems",
         "robotics"
       ],
-      "pushed_at": "2027-01-01T09:07:15Z",
+      "pushed_at": "2027-01-02T09:06:45Z",
       "created_at": "2016-11-24T01:33:30Z",
       "archived": false,
       "starred_at": "2026-03-17T02:22:00Z"
@@ -688,8 +688,8 @@
       "html_url": "https://github.com/ApolloAuto/apollo",
       "description": "An open autonomous driving platform",
       "language": "C++",
-      "stargazers_count": 26974,
-      "forks_count": 9957,
+      "stargazers_count": 26976,
+      "forks_count": 9958,
       "topics": [
         "apollo",
         "autonomous-driving",
@@ -719,7 +719,7 @@
         "research-papers",
         "self-driving"
       ],
-      "pushed_at": "2027-01-01T05:44:37Z",
+      "pushed_at": "2027-01-02T05:07:18Z",
       "created_at": "2026-01-13T08:43:20Z",
       "archived": false,
       "starred_at": "2026-03-17T02:15:36Z"
@@ -730,8 +730,8 @@
       "html_url": "https://github.com/ZJU-LLMs/Foundations-of-LLMs",
       "description": "A book for Learning the Foundations of LLMs",
       "language": null,
-      "stargazers_count": 18824,
-      "forks_count": 1787,
+      "stargazers_count": 18826,
+      "forks_count": 1786,
       "topics": [],
       "pushed_at": "2025-12-12T01:55:18Z",
       "created_at": "2024-06-30T06:39:47Z",
@@ -779,8 +779,8 @@
       "html_url": "https://github.com/microsoft/AI-For-Beginners",
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
-      "stargazers_count": 72381,
-      "forks_count": 14207,
+      "stargazers_count": 72407,
+      "forks_count": 14215,
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -804,8 +804,8 @@
       "html_url": "https://github.com/microsoft/ML-For-Beginners",
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
       "language": "Jupyter Notebook",
-      "stargazers_count": 93155,
-      "forks_count": 23180,
+      "stargazers_count": 93175,
+      "forks_count": 23182,
       "topics": [
         "data-science",
         "education",
@@ -831,8 +831,8 @@
       "html_url": "https://github.com/karpathy/nn-zero-to-hero",
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
-      "stargazers_count": 26929,
-      "forks_count": 3890,
+      "stargazers_count": 26946,
+      "forks_count": 3889,
       "topics": [],
       "pushed_at": "2024-08-18T12:16:26Z",
       "created_at": "2022-09-08T21:23:25Z",
@@ -845,8 +845,8 @@
       "html_url": "https://github.com/GokuMohandas/Made-With-ML",
       "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
       "language": "Jupyter Notebook",
-      "stargazers_count": 50527,
-      "forks_count": 7871,
+      "stargazers_count": 50530,
+      "forks_count": 7870,
       "topics": [
         "data-engineering",
         "data-quality",
@@ -874,7 +874,7 @@
       "html_url": "https://github.com/NirDiamant/RAG_Techniques",
       "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
       "language": "Jupyter Notebook",
-      "stargazers_count": 30955,
+      "stargazers_count": 30969,
       "forks_count": 3766,
       "topics": [
         "agentic-rag",
@@ -907,8 +907,8 @@
       "html_url": "https://github.com/NirDiamant/agents-towards-production",
       "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
       "language": "Jupyter Notebook",
-      "stargazers_count": 22217,
-      "forks_count": 2913,
+      "stargazers_count": 22222,
+      "forks_count": 2912,
       "topics": [
         "agent",
         "agent-framework",
@@ -941,7 +941,7 @@
       "html_url": "https://github.com/ashishps1/learn-ai-engineering",
       "description": "https://algomaster.io/learn/ai-engineering/course-roadmap",
       "language": null,
-      "stargazers_count": 6319,
+      "stargazers_count": 6318,
       "forks_count": 1494,
       "topics": [
         "agentic-ai",
@@ -982,7 +982,7 @@
       "html_url": "https://github.com/DLR-RM/stable-baselines3",
       "description": "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. ",
       "language": "Python",
-      "stargazers_count": 14181,
+      "stargazers_count": 14184,
       "forks_count": 2194,
       "topics": [
         "baselines",
@@ -1011,8 +1011,8 @@
       "html_url": "https://github.com/openai/baselines",
       "description": "OpenAI Baselines: high-quality implementations of reinforcement learning algorithms",
       "language": "Python",
-      "stargazers_count": 16794,
-      "forks_count": 4905,
+      "stargazers_count": 16793,
+      "forks_count": 4904,
       "topics": [],
       "pushed_at": "2024-08-01T21:31:33Z",
       "created_at": "2017-05-24T01:58:13Z",
@@ -1025,8 +1025,8 @@
       "html_url": "https://github.com/pytorch/examples",
       "description": "A set of examples around pytorch in Vision, Text, Reinforcement Learning, etc.",
       "language": "Python",
-      "stargazers_count": 24128,
-      "forks_count": 9795,
+      "stargazers_count": 24130,
+      "forks_count": 9794,
       "topics": [],
       "pushed_at": "2025-09-01T17:21:47Z",
       "created_at": "2016-08-24T03:12:48Z",
@@ -1039,8 +1039,8 @@
       "html_url": "https://github.com/aymericdamien/TensorFlow-Examples",
       "description": "TensorFlow Tutorial and Examples for Beginners (support TF v1 & v2)",
       "language": "Jupyter Notebook",
-      "stargazers_count": 43715,
-      "forks_count": 14552,
+      "stargazers_count": 43716,
+      "forks_count": 14553,
       "topics": [
         "deep-learning",
         "examples",
@@ -1060,8 +1060,8 @@
       "html_url": "https://github.com/scikit-learn/scikit-learn",
       "description": "scikit-learn: machine learning in Python",
       "language": "Python",
-      "stargazers_count": 68864,
-      "forks_count": 27878,
+      "stargazers_count": 68879,
+      "forks_count": 27881,
       "topics": [
         "data-analysis",
         "data-science",
@@ -1069,7 +1069,7 @@
         "python",
         "statistics"
       ],
-      "pushed_at": "2026-12-31T15:11:44Z",
+      "pushed_at": "2027-01-02T08:55:17Z",
       "created_at": "2010-08-17T09:43:38Z",
       "archived": false,
       "starred_at": "2025-10-30T12:41:09Z"
@@ -1080,7 +1080,7 @@
       "html_url": "https://github.com/skindhu/Build-A-Large-Language-Model-CN",
       "description": "《Build a Large Language Model (From Scratch)》是一本深入探讨大语言模型原理与实现的电子书，适合希望深入了解 GPT 等大模型架构、训练过程及应用开发的学习者。为了让更多中文读者能够接触到这本极具价值的教材，我决定将其翻译成中文，并通过 GitHub 进行开源共享。",
       "language": "HTML",
-      "stargazers_count": 4235,
+      "stargazers_count": 4236,
       "forks_count": 696,
       "topics": [],
       "pushed_at": "2026-08-10T02:54:48Z",
@@ -1095,7 +1095,7 @@
       "description": ":sparkles::sparkles:Latest Advances on Multimodal Large Language Models",
       "language": null,
       "stargazers_count": 18104,
-      "forks_count": 1142,
+      "forks_count": 1143,
       "topics": [
         "chain-of-thought",
         "in-context-learning",
@@ -1122,8 +1122,8 @@
       "html_url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
       "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
       "language": "Jupyter Notebook",
-      "stargazers_count": 30826,
-      "forks_count": 6964,
+      "stargazers_count": 30831,
+      "forks_count": 6966,
       "topics": [
         "artificial-intelligence",
         "book",
@@ -1144,7 +1144,7 @@
       "html_url": "https://github.com/josephmisiti/awesome-machine-learning",
       "description": "A curated list of awesome Machine Learning frameworks, libraries and software.",
       "language": "Python",
-      "stargazers_count": 75056,
+      "stargazers_count": 75063,
       "forks_count": 15730,
       "topics": [],
       "pushed_at": "2026-12-29T19:05:25Z",
@@ -1159,7 +1159,7 @@
       "description": "✅（已完结）超级全面的 深度学习 笔记【土堆 Pytorch】【李沐 动手学深度学习】【吴恩达 深度学习】【大飞 大模型Agent】",
       "language": "Jupyter Notebook",
       "stargazers_count": 24483,
-      "forks_count": 2678,
+      "forks_count": 2679,
       "topics": [
         "agent",
         "agents",
@@ -1189,8 +1189,8 @@
       "html_url": "https://github.com/datawhalechina/llm-cookbook",
       "description": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
       "language": "Jupyter Notebook",
-      "stargazers_count": 25100,
-      "forks_count": 3010,
+      "stargazers_count": 25099,
+      "forks_count": 3008,
       "topics": [
         "cookbook",
         "llm"
@@ -1206,8 +1206,8 @@
       "html_url": "https://github.com/keras-team/keras",
       "description": "Deep Learning for humans",
       "language": "Python",
-      "stargazers_count": 64503,
-      "forks_count": 19822,
+      "stargazers_count": 64506,
+      "forks_count": 19823,
       "topics": [
         "data-science",
         "deep-learning",
@@ -1218,7 +1218,7 @@
         "pytorch",
         "tensorflow"
       ],
-      "pushed_at": "2026-12-31T00:02:35Z",
+      "pushed_at": "2027-01-01T11:41:41Z",
       "created_at": "2015-03-28T00:35:42Z",
       "archived": false,
       "starred_at": "2025-10-17T12:50:37Z"
@@ -1229,8 +1229,8 @@
       "html_url": "https://github.com/labmlai/annotated_deep_learning_paper_implementations",
       "description": "🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠",
       "language": "Python",
-      "stargazers_count": 67867,
-      "forks_count": 6748,
+      "stargazers_count": 67869,
+      "forks_count": 6747,
       "topics": [
         "attention",
         "deep-learning",
@@ -1271,8 +1271,8 @@
       "html_url": "https://github.com/deepseek-ai/awesome-deepseek-integration",
       "description": "Integrate the DeepSeek API into popular software",
       "language": null,
-      "stargazers_count": 40311,
-      "forks_count": 4425,
+      "stargazers_count": 40318,
+      "forks_count": 4427,
       "topics": [
         "awesome",
         "deepseek"
@@ -1288,7 +1288,7 @@
       "html_url": "https://github.com/deepseek-ai/DeepSeek-Coder",
       "description": "DeepSeek Coder: Let the Code Write Itself",
       "language": "Python",
-      "stargazers_count": 24440,
+      "stargazers_count": 24443,
       "forks_count": 2952,
       "topics": [],
       "pushed_at": "2025-11-11T06:44:56Z",
@@ -1303,7 +1303,7 @@
       "description": null,
       "language": "C++",
       "stargazers_count": 1853,
-      "forks_count": 1000,
+      "forks_count": 1001,
       "topics": [
         "3d-map",
         "autonomous-driving",
@@ -1326,8 +1326,8 @@
       "html_url": "https://github.com/autowarefoundation/autoware",
       "description": "Autoware - the world's leading open-source software project for autonomous driving",
       "language": "Dockerfile",
-      "stargazers_count": 12372,
-      "forks_count": 3760,
+      "stargazers_count": 12375,
+      "forks_count": 3759,
       "topics": [
         "autonomous-driving",
         "autonomous-vehicles",
@@ -1360,8 +1360,8 @@
       "html_url": "https://github.com/jwasham/coding-interview-university",
       "description": "A complete computer science study plan to become a software engineer.",
       "language": null,
-      "stargazers_count": 366401,
-      "forks_count": 85215,
+      "stargazers_count": 366433,
+      "forks_count": 85210,
       "topics": [
         "algorithm",
         "algorithms",
@@ -1442,7 +1442,7 @@
       "html_url": "https://github.com/practical-tutorials/project-based-learning",
       "description": "Curated list of project-based tutorials",
       "language": "Python",
-      "stargazers_count": 292763,
+      "stargazers_count": 292810,
       "forks_count": 37002,
       "topics": [
         "beginner-project",
@@ -1465,8 +1465,8 @@
       "html_url": "https://github.com/TheAlgorithms/C-Plus-Plus",
       "description": "Collection of various algorithms in mathematics, machine learning, computer science and physics implemented in C++ for educational purposes.",
       "language": "C++",
-      "stargazers_count": 35019,
-      "forks_count": 7942,
+      "stargazers_count": 35022,
+      "forks_count": 7944,
       "topics": [
         "algorithm",
         "algorithm-competitions",
@@ -1516,7 +1516,7 @@
       "html_url": "https://github.com/gabime/spdlog",
       "description": "Fast C++ logging library.",
       "language": "C++",
-      "stargazers_count": 29961,
+      "stargazers_count": 29958,
       "forks_count": 5294,
       "topics": [
         "cpp",
@@ -1536,7 +1536,7 @@
       "html_url": "https://github.com/youngyangyang04/leetcode-master",
       "description": "《代码随想录》LeetCode 刷题攻略：200道经典题目刷题顺序，共60w字的详细图解，视频难点剖析，50余张思维导图，支持C++，Java，Python，Go，JavaScript等多语言版本，从此算法学习不再迷茫！🔥🔥 来看看，你会发现相见恨晚！🚀 ",
       "language": "Shell",
-      "stargazers_count": 62905,
+      "stargazers_count": 62906,
       "forks_count": 12228,
       "topics": [
         "algorithm",
@@ -1575,7 +1575,7 @@
       "html_url": "https://github.com/guofei9987/scikit-opt",
       "description": "Genetic Algorithm, Particle Swarm Optimization, Simulated Annealing, Ant Colony Optimization Algorithm,Immune Algorithm, Artificial Fish Swarm Algorithm, Differential Evolution and TSP(Traveling salesman) ",
       "language": "Python",
-      "stargazers_count": 6747,
+      "stargazers_count": 6748,
       "forks_count": 1109,
       "topics": [
         "ant-colony-algorithm",
